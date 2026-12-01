@@ -20,9 +20,9 @@ Physics graduate (Universitas Indonesia) building data and machine learning proj
 
 ## Tech
 
-**Languages:** Python, SQL, JavaScript
-**Data/ML:** NumPy, pandas, scikit-learn, TensorFlow/Keras, PyTorch, Jupyter
-**Tools:** Git, Streamlit, ChromaDB, LangChain
+- **Languages:** Python, SQL, JavaScript
+- **Data/ML:** NumPy, pandas, scikit-learn, TensorFlow/Keras, PyTorch, Jupyter
+- **Tools:** Git, Streamlit, ChromaDB, LangChain
 
 ## Publication
 
