@@ -32,3 +32,5 @@ Physics graduate (Universitas Indonesia) building data and machine learning proj
 
 - [LinkedIn](https://www.linkedin.com/in/muhammad-aliza-mudrikah-0535681bb/)
 - Email: alzzamuhammad77@gmail.com
+
+prs_4d86be
